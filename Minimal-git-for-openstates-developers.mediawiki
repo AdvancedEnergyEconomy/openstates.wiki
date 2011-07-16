@@ -1,0 +1,7 @@
+Git is a version control system developed by Linus Torvalds for use in the development of the Linux kernel and associated code. Some people describe git as "the tool Linus created to make other people feel stupid." If you are used to cvs or svn or even mercurial, git may be very confusing.
+
+If you are unfamiliar with git, keep it simple. Do not create branches. Just clone the openstates repository and check your code changes into your clone. When you are finished enough with something that it is submittable, you will be generating a pull-request from some copy of the repository that you have to the main repository. By the time you are ready to do this, you will have had time to figure it out. If you are new to OpenStates, you should not be generating a pull-request very quickly. If you only clone the main repository, then you need only do a "git pull" periodically, to fetch updates that others have made and resolve any conflicts between those updates and your code. And if you are doing a new scraper for a state, there should be no conflicts to resolve.
+
+If you want to share code with others without having that code be included in the OpenStates repository, you can set up your own branch of the openstates repository on github. You would then check in changes to your clone of the repository and push those changes to your branch. But if you have code to share, you have had enough time to figure this out.
+
+You will eventually create a pull-request from your branch to the main repository and your code may get included in the main repository.
