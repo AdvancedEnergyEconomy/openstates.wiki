@@ -2,3 +2,5 @@ Every state legislature makes information available over the web. How they do th
 
 The OpenState project is trying to capture data from all the legislatures into a single information source. APIs have been defined for Bills, Legislators, Committees, and for certain Events. Some states provide a very simple views of these entities. Some states provide extremely complex views of them. There is always some mis-match between the OpenStates data structures and what is provided by various states, but the OpenStates data can capture the important concepts in the legislative procedures of almost all of the states. And the structures defined in the OpenStates API are extensible and so extra information can be added to them, even when that information may be available in no other state.
 
+==== Resources ====
+* [[Glossaries of Terms Used in Different Legislatures]]
