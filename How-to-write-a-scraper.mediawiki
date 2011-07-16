@@ -1,0 +1,11 @@
+The main steps, generally speaking, to writing a OpenStates scraper are:
+
+# learn python - many texts and web-based tutorials are available.
+# install python 2.7 and the [[Installing OpenStates Libraries|openstates supporting libraries]], for [[Windows Scraper Prerequisites|Windows]], [[Unix Scraper Prerequisites|*nix]], [[Mac OS X Scraper Prerequisites|Mac OS X]].
+# check out the OpenStates source code from github and see how others have done this.
+# find a state and locate the on-line information for its legislature.
+# find lists of all bills, legislators, committees - how many of each are there and are any missed from the list?
+# having found what to look for, locate detailed information for bills, legislators, committees.
+# override methods in [[OpenStates Scraper Library|OpenStates scripts]] for saving bills, legislators, committees, matching the information you have found to the desired information in the OpenStates objects.
+# check code in to a branch you have set up on github, or issue a pull request against the main repository.
+
