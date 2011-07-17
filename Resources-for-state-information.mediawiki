@@ -1,0 +1,58 @@
+==== AK ====
+* http://www.legis.state.ak.us/
+* http://www.legis.state.ak.us/basis/
+==== AL ====
+==== AR ====
+==== AZ ====
+==== CA ====
+* http://www.legislature.ca.gov
+* http://www.legislature.ca.gov/quicklinks/glossary.html
+* http://leginfo.public.ca.gov
+==== CO ====
+==== CT ====
+==== DC ====
+==== DE ====
+==== FL ====
+==== GA ====
+==== HI ====
+==== IA ====
+==== ID ====
+==== IL ====
+==== IN ====
+==== KS ====
+==== KY ====
+==== LA ====
+==== MA ====
+==== MD ====
+==== ME ====
+==== MI ====
+==== MN ====
+==== MO ====
+==== MS ====
+==== MT ====
+==== NC ====
+==== ND ====
+==== NH ====
+==== NJ ====
+==== NM ====
+==== NV ====
+==== NY ====
+==== OH ====
+==== OK ====
+==== OR ====
+==== PA ====
+==== PR ====
+==== RI ====
+* http://www.rilin.state.ri.us/
+==== SC ====
+==== SD ====
+==== TN ====
+==== TX ====
+==== UT ====
+==== VA ====
+==== VT ====
+==== WA ====
+==== WI ====
+* http://legis.wisconsin.gov/glossary.htm
+==== WV ====
+==== WY ====
