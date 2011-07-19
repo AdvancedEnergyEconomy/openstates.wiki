@@ -25,14 +25,30 @@ Suitable display names are descriptive but also short and obey a given style.
 
 ### Ordinals
 
-* If no special sessions are present: [Ordinal] Legislature
+* If no special sessions are present:
+ * [Ordinal] Legislature
 
 * If special sessions are present:
  * [Ordinal] Regular Session
- * [Ordinal], [Ordinal] Special Session
+ * [Ordinal], [Ordinal] Special Session  
+
+* Examples:
+
+        82nd Legislature
+ 
+        82nd Regular Session
+        82nd, 3rd Special Session
+
 
 ### Years
 
 * [Year/Year-Range] Regular Session
 * [Year/Year-Range], [Ordinal] Special Session
 * [Mon. Year] Special Session
+* Examples:
+
+        2010 Regular Session
+        2011-2012, 4th Special Session
+        Dec. 2011 Special Session
+
+
