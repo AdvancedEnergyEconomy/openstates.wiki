@@ -25,14 +25,14 @@ Suitable display names are descriptive but also short and obey a given style.
 
 ### Ordinals
 
-If no special sessions are present: [Ordinal] Legislature
+* If no special sessions are present: [Ordinal] Legislature
 
-If special sessions are present:
-[Ordinal] Regular Session
-[Ordinal], [Ordinal] Special Session
+* If special sessions are present:
+ * [Ordinal] Regular Session
+ * [Ordinal], [Ordinal] Special Session
 
 ### Years
 
-[Year/Year-Range] Regular Session
-[Year/Year-Range], [Ordinal] Special Session
-[Mon. Year] Special Session
+* [Year/Year-Range] Regular Session
+* [Year/Year-Range], [Ordinal] Special Session
+* [Mon. Year] Special Session
