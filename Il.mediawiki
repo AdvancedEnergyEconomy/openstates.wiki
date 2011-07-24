@@ -1,1 +1,0 @@
-Status: a BeautifulSoup scraper exists, some work will be needed to get it running again 
