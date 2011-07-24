@@ -7,11 +7,8 @@ If you are going to write code that you want to be included in openstates, you w
 On your local system, you then clone your fork. It can be confusing, so try to keep this in mind. As you make changes, you can check them in at any time. Git encourages you to check in often and it is ok to do this. Checking in changes only the state of the local clone of your fork of the original repository. You can even combine your checkins. Say that you have committed to your clone 10 times, but you want to coalesce those into one commit that you are going to push to your fork. Maybe you want to do this so that your development process does not look quite so chaotic. You can do this. Do a search on '[http://lmgtfy.com/?q=git+combine+commits git combine commits]' and you will see the rebase command can do exactly this.
 
 A lot of the documentation on git seems to assume you are a committer to a project. If you were a committer to openstates, your do this once:
-
  git clone https://github.com/sunlightlabs/openstates.git
-
 And then you do this in the course of your work:
-
  cd openstates
  git pull (and deal with any conflicts that may arise)
  ... do stuff...
@@ -21,15 +18,11 @@ And then you do this in the course of your work:
  git pull (and, again, deal with any conflicts that may arise)
  git push
  ... return to "do stuff" ...
-
 If you are not a committer, your process is a little more complicated. This is unfortunate, because if you are starting out with both git and openstates, you have even more to learn. You will do this only once:
-
  (got to github.com and fork the openstates repository into your account)
  git clone https://github.com/<your name>/openstates.git
  git remote add upstream https://github.com/sunlightlabs/openstates.git
-
 You can use another word for "upstream" if you like. And then you do this in the course of your work:
-
  cd openstates
  git fetch upstream
  git merge upstream/master
@@ -43,5 +36,4 @@ You can use another word for "upstream" if you like. And then you do this in the
  git pull (and, again, deal with any conflicts that may arise)
  git push
  ... return to "do stuff" ...
-
-The "git push" is only pushing code to your fork. So, when you want your stuff to be included in the main project, send a note to the list with your repository URL or issue a pull-request from your fork to the main repository and, if people like what you have done, your stuff will be pulled into the main repository.
+This "git push" is only pushing code to your fork. So, when you want your stuff to be included in the main project, send a note to the list with your repository URL or issue a pull-request from your fork to the main repository and, if people like what you have done, your stuff will be pulled into the main repository.
