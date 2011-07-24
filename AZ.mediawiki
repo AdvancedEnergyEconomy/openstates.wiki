@@ -1,0 +1,3 @@
+Status: Experimental
+* likely to be promoted to Ready during Q2
+* http://azleg.gov/xml/ exists, but we aren't using it (less data) 
