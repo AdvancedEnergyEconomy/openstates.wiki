@@ -1,0 +1,2 @@
+Status: Experimental as of Q1 2011
+* we've been told about http://wslwebservices.leg.wa.gov/ and ftp://ftp.leg.wa.gov/VoteHistory/ 
