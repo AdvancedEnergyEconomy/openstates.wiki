@@ -1,0 +1,2 @@
+Status: state has been attempted by several, seems to pose problems
+* one known problem is lack of clean district names, may need to hard code a list (wait until redistricting?) 
