@@ -1,0 +1,3 @@
+Status: a bill scraper exists, in unknown state
+* some work on a legislator scraper started at PyCon 2011
+* found legislators quite difficult to parse 
