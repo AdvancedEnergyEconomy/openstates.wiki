@@ -1,0 +1,2 @@
+Status: Experimental, could probably go Ready soon
+* Considering either checking data or combining data with http://www.richmondsunlight.com/ 
