@@ -172,6 +172,7 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
   "old_roles": {},
   "roles": [
     {
+      "leg_id": "UTL000001",
       "term": "2011-2012",
       "end_date": null,
       "district_name": "22",
@@ -185,12 +186,13 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
       "start_date": null
     }
   ],
-  "committees": [
+  "committee_positions": [
     {
       "term": "2011-2012",
       "committee_id": "UTC000009",
       "chamber_name": "upper",
       "chamber_id": "UTCM01",
+      "leg_id": "UTL000001",
       "state_id": "ut",
       "subcommittee": null,
       "name": "Revenue and Taxation Committee",
@@ -198,6 +200,7 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
     },
     {
       "term": "2011-2012",
+      "leg_id": "UTL000001",
       "committee_id": "UTC000011",
       "name": "Transportation and Public Utilities and Technology Committee",
       "type": "member",
@@ -216,10 +219,7 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
       "phone": "(404) 656-0202",
       "fax": "(404) 656-0203",
       "address": "111 Broadway\n Salt Lake City,\n Utah 33112",
-      "coordinates": [
-        -32.123123,
-        101.2212
-      ]
+      "coordinates": [ -32.123123, 101.2212 ]
     },
     {
       "office_id": "UTO000003",
@@ -229,10 +229,7 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
       "phone": "(404) 555-1212",
       "fax": null,
       "address": "88 Main St\n Provo,\n Utah 34123",
-      "coordinates": [
-        -7.32,
-        72.444
-      ]
+      "coordinates": [ -7.32, 72.444 ]
     }
   ]
 }
