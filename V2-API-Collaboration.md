@@ -103,7 +103,8 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
 ```
 
 ### /api/v2/legislators/ut
-### /api/v2/legislators/ut/upper (alternative?)
+### /api/v2/legislators/ut?chamber_name=upper (search based on keyed property values)
+### /api/v2/legislators/ut?district_id=UTD000022  (search based on keyed property values)
 
 ```objc
 [
@@ -135,7 +136,6 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
 ```
 
 ### /api/v2/legislators/UTL000001
-### /api/v2/legislators/ut/UTL000001 (alternative?)
 
 ```objc
 {
