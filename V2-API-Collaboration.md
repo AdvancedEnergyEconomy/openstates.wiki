@@ -34,11 +34,13 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
   "legislature_name": "Texas Legislature",
   "chambers": [
     "upper": {
+      "chamber_id": "TXCM01",
       "name": "Senate",
       "term": 4,
       "title": "Senator"
     },
     "lower": {
+      "chamber_id": "TXCM02",
       "name": "House of Representatives",
       "term": 2,
       "title": "Representative"
@@ -97,5 +99,141 @@ The contents below do not reflect reality, yet.  This is only for collaborative 
       "display_name": "82nd Legislature, 1st Called Session"
     }
   }
+}
+```
+
+### /api/v2/legislators/ut
+### /api/v2/legislators/ut/upper (alternative?)
+
+```objc
+[
+  {
+    "id": "UTL000001",
+    "state_id": "ut",
+    "active": true,
+    "chamber_name": "upper",
+    "chamber_id": "UTCM01",
+    "first_name": "J. Stuart",
+    "middle_name": "",
+    "last_name": "Adams",
+    "suffixes": "",
+    "full_name": "J. Stuart Adams",
+    "district_name": "22",
+    "district_id": "UTD000022",
+    "party": "Republican",
+    "photo_url": "http://www.utahsenate.org/images/member-photos/ADAMSJS.jpg",
+    "votesmart_id": "50400",
+    "transparencydata_id": "7550a6b5867547f9b52f418a4e59a202",
+    "emails": [
+      "jsadams@utahsenate.org",
+      "campaign@votejstewart.com"
+    ],
+    "created_at": "2011-01-14 22:24:08",
+    "updated_at": "2011-10-24 02:53:40",
+  }
+]
+```
+
+### /api/v2/legislators/UTL000001
+### /api/v2/legislators/ut/UTL000001 (alternative?)
+
+```objc
+{
+  "id": "UTL000001",
+  "state_id": "ut",
+  "active": true,
+  "chamber_name": "upper",
+  "chamber_id": "UTCM01",
+  "first_name": "J. Stuart",
+  "middle_name": "",
+  "last_name": "Adams",
+  "suffixes": "",
+  "full_name": "J. Stuart Adams",
+  "district_name": "22",
+  "district_id": "UTD000022",
+  "party": "Republican",
+  "photo_url": "http://www.utahsenate.org/images/member-photos/ADAMSJS.jpg",
+  "votesmart_id": "50400",
+  "transparencydata_id": "7550a6b5867547f9b52f418a4e59a202",
+  "emails": [
+    "jsadams@utahsenate.org",
+    "campaign@votejstewart.com"
+  ],
+  "websites": [
+    "http://www.utahsenate.org/aspx/senmember.aspx?dist=22",
+    "http://www.votejstewart.com"
+  ],
+  "created_at": "2011-01-14 22:24:08",
+  "updated_at": "2011-10-24 02:53:40",
+  "sources": [
+    "http://www.utahsenate.org/aspx/roster.aspx",
+    "http://www.utahsenate.org/aspx/senmember.aspx?dist=22"
+  ],
+  "old_roles": {},
+  "roles": [
+    {
+      "term": "2011-2012",
+      "end_date": null,
+      "district_name": "22",
+      "level": "state",
+      "country": "us",
+      "chamber_name": "upper",
+      "chamber_id": "UTCM01",
+      "state_id": "ut",
+      "party": "Republican",
+      "type": "member",
+      "start_date": null
+    }
+  ],
+  "committees": [
+    {
+      "term": "2011-2012",
+      "committee_id": "UTC000009",
+      "chamber_name": "upper",
+      "chamber_id": "UTCM01",
+      "state_id": "ut",
+      "subcommittee": null,
+      "name": "Revenue and Taxation Committee",
+      "type": "member"
+    },
+    {
+      "term": "2011-2012",
+      "committee_id": "UTC000011",
+      "name": "Transportation and Public Utilities and Technology Committee",
+      "type": "member",
+      "chamber_name": "upper",
+      "chamber_id": "UTCM01",
+      "state_id": "ut",
+      "subcommittee": null
+    }
+  ],
+  "offices": [
+    {
+      "office_id": "UTO000002",
+      "leg_id": "UTL000001",
+      "type": "capitol",
+      "state_id": "ut",
+      "phone": "(404) 656-0202",
+      "fax": "(404) 656-0203",
+      "address": "111 Broadway\n Salt Lake City,\n Utah 33112",
+      "coordinates": [
+        -32.123123,
+        101.2212
+      ]
+    },
+    {
+      "office_id": "UTO000003",
+      "leg_id": "UTL000001",
+      "state_id": "ut",
+      "type": "district",
+      "phone": "(404) 555-1212",
+      "fax": null,
+      "address": "88 Main St\n Provo,\n Utah 34123",
+      "coordinates": [
+        -7.32,
+        72.444
+      ]
+    }
+  ]
 }
 ```
