@@ -24,6 +24,7 @@ Senate API issues:
   * Bill action ordering is mangled--an errant date sort occurring in the api somewhere
   * Sponsors are getting mangled on some bills
   * Bills have no session attribute
+  * Assembly same-as id's aren't consistently displayed on the on the senate site.
 
 Weirdness Of NY Companion Bills
 ===================================
