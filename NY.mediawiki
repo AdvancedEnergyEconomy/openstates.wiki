@@ -29,7 +29,8 @@ Senate API issues:
 Weirdness Of NY Companion Bills
 ===================================
 
-New York handles companion bills different from all other states. So-called "same-as" bills share identical actions, but have different bill numbers. One is frequently substituted for the other, effectively killing the substitutee.
+NY has "same-as" bills, which are companion bills. It also has "uni bills", which as same-as bills that can only be amended if the amendment passes both houses. In other respects, they're two separate bills though.
+
 
 Other Vagaries of NY Legislative Info
 ==========================================
