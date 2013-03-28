@@ -1,3 +1,0 @@
-Status:
-* some code exists for legislators & committees
-* we were sent a link to ftp://www.arkleg.state.ar.us/dfadooas for bill info 
