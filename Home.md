@@ -4,7 +4,11 @@ Welcome to the openstates wiki!
 * [[Session Naming Style Guide]]
 * [[Third-Party Resources]]
 
-### Per State Scraper Info 
+## Supplementary Documentation
+
+* [[Categorization]]
+
+## Per State Scraper Info 
 
 (add as needed)
 
