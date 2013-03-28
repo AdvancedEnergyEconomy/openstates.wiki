@@ -1,3 +1,0 @@
-Status:
-* being actively worked on by Michael Stephens
-* expected in experimental during Q2 
