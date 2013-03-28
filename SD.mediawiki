@@ -1,2 +1,0 @@
-Status: experimental
-* site is notoriously flaky/slow, runs can take ~24 hrs 

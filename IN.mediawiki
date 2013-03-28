@@ -1,2 +1,0 @@
-Status: turned on as Experimental during Q2
-* votes are handwritten PDFs, will likely need a better source 

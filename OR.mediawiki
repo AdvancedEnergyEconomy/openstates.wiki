@@ -1,4 +1,0 @@
-Status:
-* bill & legislator scrapers in good shape
-* needs votes & committees
-* hopefully will go experimental Q2 2011 

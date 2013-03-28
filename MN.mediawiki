@@ -1,3 +1,0 @@
-Status: Ready
-* no source for senate roll call votes online
-* speaking to people in MN revisor's office about improving their bulk downloads to be usable (currently truncate sponsors at 5 and actions at 35) 
