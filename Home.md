@@ -1,5 +1,6 @@
-
 ## Supplementary Documentation
+
+(please avoid editing unless approved by project leads)
 
 * [[Session Naming Style Guide]]
 * [[Categorization]]
