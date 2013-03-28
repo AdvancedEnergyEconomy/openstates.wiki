@@ -1,2 +1,0 @@
-Status: Ready
-* a few issues around parsing the journal 
