@@ -1,12 +1,10 @@
-Welcome to the openstates wiki!
-
-* [[How To Write a Scraper]]
-* [[Session Naming Style Guide]]
-* [[Third-Party Resources]]
 
 ## Supplementary Documentation
 
+* [[Session Naming Style Guide]]
 * [[Categorization]]
+* [[Third-Party Resources]]
+
 
 ## Per State Scraper Info 
 
