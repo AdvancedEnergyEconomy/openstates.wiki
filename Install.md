@@ -2,6 +2,7 @@ Welcome to the openstates wiki!
 
 Install for Mac OS X:
 
+```
 brew update
 brew install mysql
 brew install python
@@ -26,3 +27,4 @@ cd openstates
 mkvirtualenv openstates
 workon openstates
 pip install -r requirements.txt
+```
